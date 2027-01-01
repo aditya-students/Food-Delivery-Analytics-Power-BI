@@ -53,7 +53,7 @@ The report contains six major dashboard pages.
 
 <u>Objective:</u> Understand the overall business performance at a glance.
 
-![Executive Overview](screenshots/01-executive-overview.webp)
+![Executive Overview](screenshots/Executive&Overview.png)
 
 **Key Features:**
 - Total Revenue
@@ -72,7 +72,7 @@ The report contains six major dashboard pages.
 
 <u>Objective:</u> Understand customer behavior, segmentation, and purchasing patterns.
 
-![Customer Analytics](screenshots/02-customer-analytics.webp)
+![Customer Analytics](screenshots/Customer&Analytics.png)
 
 **Key Features:**
 - New vs. Repeat Customer Analysis
@@ -90,7 +90,7 @@ The report contains six major dashboard pages.
 
 <u>Objective:</u> Analyze restaurant performance based on cuisine, pricing, ratings, and order demand.
 
-![Restaurant Performance](screenshots/03-restaurant-performance.webp)
+![Restaurant Performance](screenshots/Restaurant&Performance.png)
 
 **Key Features:**
 - Cost Bucket vs. Orders
@@ -110,7 +110,7 @@ The report contains six major dashboard pages.
 
 <u>Objective:</u> Evaluate delivery efficiency and identify operational bottlenecks.
 
-![Delivery and Operations](screenshots/04-delivery-operations.webp)
+![Delivery and Operations](screenshots/Delivery&Operations.png)
 
 **Key Features:**
 - Delivery Status Breakdown
@@ -126,29 +126,12 @@ The report contains six major dashboard pages.
 
 **Business Value:** Helps identify cities with delivery challenges, monitor cancellation patterns, and understand where operational improvements may be required.
 
-### 5️⃣ Advanced Insights
 
-<u>Objective:</u> Enable dynamic KPI analysis and interactive exploration of business data.
-
-![Advanced Insights](screenshots/05-advanced-insights.webp)
-
-**Key Features:**
-- Dynamic KPI Selection
-- Average Delivery Time Analysis
-- Average Order Value Analysis
-- Orders Analysis
-- Revenue Analysis
-- Dynamic Trend Visualization
-- Comparative Scatter Plot
-- Power BI Q&A Visual
-
-**Business Value:** Allows stakeholders to switch between different business metrics and explore trends without creating separate visualizations for every KPI.
-
-### 6️⃣ Restaurant Details
+###  Restaurant Details
 
 <u>Objective:</u> Analyze the performance of an individual restaurant.
 
-![Restaurant Details](screenshots/06-restaurant-details.webp)
+![Restaurant Details](screenshots/Restaurant&Details.png)
 
 **Key Features:**
 - Restaurant-wise Selection
