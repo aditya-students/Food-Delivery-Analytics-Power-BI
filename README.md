@@ -74,7 +74,7 @@ The report contains six major dashboard pages.
 
 **Objective:** Analyze customer behavior, segmentation, engagement, and purchasing patterns.
 
-![Customer Analytics](./screenshots/Customer%20Analytics.png)
+![Customer Analytics](./screenshots/Cutomer%20Analytics.png)
 
 **Key Features:**
 - New vs. Repeat Customer Analysis
