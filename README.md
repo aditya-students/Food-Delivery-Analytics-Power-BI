@@ -49,16 +49,16 @@ The final report consists of **6 interactive dashboard pages**, each designed to
 
 The report contains six major dashboard pages.
 
-### 1️⃣ Executive Overview
+### 1. Executive Overview
 
-<u>Objective:</u> Understand the overall business performance at a glance.
+**Objective:** Provide a comprehensive snapshot of overall business performance and key operational metrics.
 
-![Executive Overview](screenshots/Executive&Overview.png)
+![Executive Overview](./screenshots/Executive%20Overview.png)
 
 **Key Features:**
 - Total Revenue
 - Total Orders
-- Average Order Value
+- Average Order Value (AOV)
 - Average Delivery Time
 - Order Status Breakdown
 - City-wise Revenue Analysis
@@ -66,13 +66,15 @@ The report contains six major dashboard pages.
 - Revenue and Orders Trends
 - Dynamic City Filter
 
-**Business Value:** Helps management understand overall revenue performance, order distribution, delivery efficiency, and the contribution of different cities and restaurants.
+**Business Value:** Enables management to monitor overall business performance, evaluate revenue trends, understand order distribution, assess delivery efficiency, and identify top-performing cities and restaurants.
 
-### 2️⃣ Customer Analytics
+---
 
-<u>Objective:</u> Understand customer behavior, segmentation, and purchasing patterns.
+### 2. Customer Analytics
 
-![Customer Analytics](screenshots/Customer&Analytics.png)
+**Objective:** Analyze customer behavior, segmentation, engagement, and purchasing patterns.
+
+![Customer Analytics](./screenshots/Customer%20Analytics.png)
 
 **Key Features:**
 - New vs. Repeat Customer Analysis
@@ -84,33 +86,37 @@ The report contains six major dashboard pages.
 - Top Customers by Revenue and Orders
 - Table Booking Filter
 
-**Business Value:** Helps identify customer segments, understand purchasing patterns, and develop strategies for customer retention and loyalty.
+**Business Value:** Helps identify valuable customer segments, understand purchasing behavior, measure customer retention, and develop strategies to improve customer loyalty and engagement.
 
-### 3️⃣ Restaurant Performance
+---
 
-<u>Objective:</u> Analyze restaurant performance based on cuisine, pricing, ratings, and order demand.
+### 3. Restaurant Performance
 
-![Restaurant Performance](screenshots/Restaurant&Performance.png)
+**Objective:** Evaluate restaurant performance based on cuisine, pricing, customer ratings, and order demand.
+
+![Restaurant Performance](./screenshots/Restaurant%20Performance.png)
 
 **Key Features:**
 - Cost Bucket vs. Orders
 - Orders by Cuisine
 - Average Rating by Cuisine
 - Revenue by Top 10 Restaurants
-- Restaurants by Rating Distribution
+- Restaurant Rating Distribution
 - Average Restaurant Rating
 - Total Restaurants
 - Revenue per Restaurant
 - Average Votes
 - Online vs. Offline Ordering Filter
 
-**Business Value:** Helps identify popular cuisines, understand customer preferences, compare restaurant performance, and evaluate demand across different restaurant pricing segments.
+**Business Value:** Helps identify popular cuisines, understand customer preferences, compare restaurant performance, and evaluate demand across different pricing segments.
 
-### 4️⃣ Delivery & Operations
+---
 
-<u>Objective:</u> Evaluate delivery efficiency and identify operational bottlenecks.
+### 4. Delivery & Operations
 
-![Delivery and Operations](screenshots/Delivery&Operations.png)
+**Objective:** Monitor delivery performance, evaluate operational efficiency, and identify potential bottlenecks.
+
+![Delivery & Operations](./screenshots/Delivery%20%26%20Operations.png)
 
 **Key Features:**
 - Delivery Status Breakdown
@@ -124,14 +130,15 @@ The report contains six major dashboard pages.
 - Cancelled Orders
 - Year-wise Filters
 
-**Business Value:** Helps identify cities with delivery challenges, monitor cancellation patterns, and understand where operational improvements may be required.
+**Business Value:** Enables management to monitor delivery efficiency, identify cities experiencing delivery delays, analyze cancellation patterns, and identify areas requiring operational improvements.
 
+---
 
-###  Restaurant Details
+### 5. Restaurant Details
 
-<u>Objective:</u> Analyze the performance of an individual restaurant.
+**Objective:** Provide an in-depth analysis of an individual restaurant's performance through detailed business and operational metrics.
 
-![Restaurant Details](screenshots/Restaurant&Details.png)
+![Restaurant Details](./screenshots/Restaurant%20Details.png)
 
 **Key Features:**
 - Restaurant-wise Selection
@@ -144,6 +151,8 @@ The report contains six major dashboard pages.
 - Orders by Customer Type
 - Revenue Trend
 - Orders Trend
+
+**Business Value:** Helps evaluate individual restaurant performance, track revenue and order trends, understand customer engagement, and monitor delivery operations to identify opportunities for improvement.
 
 **Business Value:** Provides a detailed performance overview of individual restaurants and helps compare their revenue, customer demand, ratings, and delivery performance.
 
